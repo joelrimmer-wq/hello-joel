@@ -2,7 +2,7 @@
 
 A small Python utility that greets you by name.
 
-## Useage
+## Usage
 
 ```bash
 python greet.py Joel
